@@ -220,6 +220,8 @@ footer{text-align:center;padding:40px 5vw;color:var(--mut);font:13px var(--mono)
 .seal{width:clamp(70px,12vw,96px);flex:none;animation:spin 20s linear infinite}
 .doc .x{position:absolute;top:16px;right:18px;background:none;border:0;color:var(--mut);font-size:24px;cursor:pointer;width:40px;height:40px;z-index:2}
 .doc .x:hover{color:#fff}
+.snd{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd);background:rgba(7,6,26,.75);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.snd:hover{border-color:var(--pri2)}
 /* CHAT */
 .cbtn{position:fixed;right:22px;bottom:22px;z-index:90;display:flex;gap:10px;align-items:center;padding:12px 18px;border-radius:999px;border:1px solid rgba(167,139,250,.4);background:#15123a;color:#fff;font:600 14px var(--font);cursor:pointer;box-shadow:0 12px 40px -12px var(--pri)}
 .cbtn:hover{border-color:var(--pri2)}
@@ -358,7 +360,7 @@ footer{text-align:center;padding:40px 5vw;color:var(--mut);font:13px var(--mono)
     <p class="sub reveal" data-i="proj_sub"></p>
     <div class="proj">
       <!-- Para añadir un vídeo: cambia <div class="ph">…</div> por <video src="assets/videos/tu-video.mp4" autoplay muted loop playsinline></video> y quita el <span class="lock"> -->
-      <div class="pc reveal"><div class="vid"><div class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg><span>android_app.mp4</span></div><span class="lock" data-i="soon"></span></div><div class="body"><h3 data-i="p1"></h3><div class="chips"><span class="chip">Android Studio</span><span class="chip">Java</span></div></div></div>
+      <div class="pc reveal"><div class="vid"><video src="assets/videos/sismocat.mp4" autoplay muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Sonido"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12" style="display:none"/><path class="m" d="m22 9-6 6M16 9l6 6"/></svg></button></div><div class="body"><h3 data-i="p1"></h3><div class="chips"><span class="chip">Android Studio</span><span class="chip">Java</span><span class="chip">Google Maps</span><span class="chip">API USGS</span></div></div></div>
       <div class="pc reveal"><div class="vid"><div class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg><span>videojuego.mp4</span></div><span class="lock" data-i="soon"></span></div><div class="body"><h3 data-i="p2"></h3><div class="chips"><span class="chip">Game dev</span></div></div></div>
       <div class="pc reveal"><div class="vid"><div class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg><span>proyecto_ia.mp4</span></div><span class="lock" data-i="soon"></span></div><div class="body"><h3 data-i="p3"></h3><div class="chips"><span class="chip">Python</span><span class="chip">Machine Learning</span></div></div></div>
       <div class="pc reveal"><div class="vid"><div class="ph"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor"/></svg><span>laravel_web.mp4</span></div><span class="lock" data-i="soon"></span></div><div class="body"><h3 data-i="p4"></h3><div class="chips"><span class="chip">Laravel</span><span class="chip">MySQL</span></div></div></div>
@@ -413,7 +415,7 @@ lv2_t:"CFGS Desarrollo de Aplicaciones Multiplataforma + Desarrollador Web y Bac
 lv1_t:"CFGM Sistemas Microinformáticos y Redes + Auxiliar de TI",lv1_d:"En el Institut Alexandre Satorras di soporte técnico, mantuve los equipos del centro y resolví incidencias.",
 skills_title:"Árbol de habilidades",skills_sub:"Pasa el ratón por los nodos.",br_ai:"IA y datos",br_tools:"Herramientas",br_sys:"Sistemas",n_sup:"Soporte técnico",n_net:"Redes locales",n_maint:"Mantenimiento de equipos",
 lang_title:"Idiomas",native:"Nativo",
-proj_title:"Proyectos",proj_sub:"Apps Android, videojuegos y proyectos de IA. Los vídeos llegan muy pronto.",soon:"Vídeo próximamente",p1:"App Android",p2:"Videojuego",p3:"Proyecto de IA",p4:"Web con Laravel",
+proj_title:"Proyectos",proj_sub:"Apps Android, videojuegos y proyectos de IA. Los vídeos llegan muy pronto.",soon:"Vídeo próximamente",p1:"SismoCat · Localizador de terremotos",p2:"Videojuego",p3:"Proyecto de IA",p4:"Web con Laravel",
 contact_title:"¿Hablamos?",contact_sub:"Busco nuevos retos en desarrollo, IA y datos.",foot:"Diseñado y desarrollado por Taron",c_btn:"Pregúntale a mi IA",c_title:"Asistente de Taron",c_sub:"Respuestas sobre su perfil",c_send:"Enviar",c_ph:"Escribe tu pregunta…"},
 ca:{ach_sub:"Prem un certificat per veure'l en detall.",lock:"BLOQUEJAT",unlock:"DESBLOQUEJANT…",view:"Veure certificat",ck:"CERTIFICAT DE FINALITZACIÓ",aw:"Atorgat a",cp:"Copiar ID",cpd:"Copiat!",l_es:"Castellà",l_ca:"Català",l_hy:"Armeni",l_en:"Anglès",nav_ach:"Assoliments",nav_path:"Trajectòria",nav_skills:"Habilitats",nav_proj:"Projectes",nav_contact:"Contacte",
 status:"Disponible · Mataró · Presencial o híbrid",
@@ -427,7 +429,7 @@ lv2_t:"CFGS Desenvolupament d'Aplicacions Multiplataforma + Desenvolupador Web i
 lv1_t:"CFGM Sistemes Microinformàtics i Xarxes + Auxiliar de TI",lv1_d:"A l'Institut Alexandre Satorras vaig donar suport tècnic, vaig mantenir els equips del centre i vaig resoldre incidències.",
 skills_title:"Arbre d'habilitats",skills_sub:"Passa el ratolí pels nodes.",br_ai:"IA i dades",br_tools:"Eines",br_sys:"Sistemes",n_sup:"Suport tècnic",n_net:"Xarxes locals",n_maint:"Manteniment d'equips",
 lang_title:"Idiomes",native:"Natiu",
-proj_title:"Projectes",proj_sub:"Apps Android, videojocs i projectes d'IA. Els vídeos arriben molt aviat.",soon:"Vídeo properament",p1:"App Android",p2:"Videojoc",p3:"Projecte d'IA",p4:"Web amb Laravel",
+proj_title:"Projectes",proj_sub:"Apps Android, videojocs i projectes d'IA. Els vídeos arriben molt aviat.",soon:"Vídeo properament",p1:"SismoCat · Localitzador de terratrèmols",p2:"Videojoc",p3:"Projecte d'IA",p4:"Web amb Laravel",
 contact_title:"En parlem?",contact_sub:"Busco nous reptes en desenvolupament, IA i dades.",foot:"Dissenyat i desenvolupat per Taron",c_btn:"Pregunta a la meva IA",c_title:"Assistent de Taron",c_sub:"Respostes sobre el seu perfil",c_send:"Envia",c_ph:"Escriu la teva pregunta…"},
 en:{ach_sub:"Click a certificate to see it in detail.",lock:"LOCKED",unlock:"UNLOCKING…",view:"View certificate",ck:"CERTIFICATE OF COMPLETION",aw:"Awarded to",cp:"Copy ID",cpd:"Copied!",l_es:"Spanish",l_ca:"Catalan",l_hy:"Armenian",l_en:"English",nav_ach:"Achievements",nav_path:"Journey",nav_skills:"Skills",nav_proj:"Projects",nav_contact:"Contact",
 status:"Available · Mataró · On-site or hybrid",
@@ -441,7 +443,7 @@ lv2_t:"Higher Diploma in Multiplatform App Development + Web & Backend Developer
 lv1_t:"Diploma in Computer Systems and Networks + IT Assistant",lv1_d:"At Institut Alexandre Satorras I provided tech support, maintained the school's computers and solved incidents.",
 skills_title:"Skill tree",skills_sub:"Hover over the nodes.",br_ai:"AI & Data",br_tools:"Tools",br_sys:"Systems",n_sup:"Tech support",n_net:"Local networks",n_maint:"Hardware maintenance",
 lang_title:"Languages",native:"Native",
-proj_title:"Projects",proj_sub:"Android apps, video games and AI projects. Videos coming very soon.",soon:"Video coming soon",p1:"Android App",p2:"Video game",p3:"AI project",p4:"Laravel web app",
+proj_title:"Projects",proj_sub:"Android apps, video games and AI projects. Videos coming very soon.",soon:"Video coming soon",p1:"SismoCat · Earthquake tracker",p2:"Video game",p3:"AI project",p4:"Laravel web app",
 contact_title:"Let's talk",contact_sub:"Looking for new challenges in development, AI and data.",foot:"Designed and built by Taron",c_btn:"Ask my AI",c_title:"Taron's assistant",c_sub:"Answers about his profile",c_send:"Send",c_ph:"Type your question…"},
 hy:{ach_sub:"Սեղմիր վկայականի վրա՝ մանրամասն տեսնելու համար։",lock:"ՓԱԿ Է",unlock:"ԲԱՑՎՈՒՄ Է…",view:"Դիտել վկայականը",ck:"ԱՎԱՐՏԱԿԱՆ ՎԿԱՅԱԿԱՆ",aw:"Տրվում է",cp:"Պատճենել ID-ն",cpd:"Պատճենված է",l_es:"Իսպաներեն",l_ca:"Կատալաներեն",l_hy:"Հայերեն",l_en:"Անգլերեն",nav_ach:"Նվաճումներ",nav_path:"Ուղի",nav_skills:"Հմտություններ",nav_proj:"Նախագծեր",nav_contact:"Կապ",
 status:"Հասանելի եմ · Մատարո · Տեղում կամ հիբրիդ",
@@ -455,7 +457,7 @@ lv2_t:"Բազմահարթակ հավելվածների մշակում + Վեբ �
 lv1_t:"Համակարգչային համակարգեր և ցանցեր + ՏՏ օգնական",lv1_d:"Institut Alexandre Satorras-ում տրամադրել եմ տեխնիկական աջակցություն, սպասարկել համակարգիչները և լուծել խնդիրներ։",
 skills_title:"Հմտությունների ծառ",skills_sub:"Մկնիկը տար հանգույցների վրայով։",br_ai:"ԱԲ և տվյալներ",br_tools:"Գործիքներ",br_sys:"Համակարգեր",n_sup:"Տեխնիկական աջակցություն",n_net:"Տեղային ցանցեր",n_maint:"Սարքավորումների սպասարկում",
 lang_title:"Լեզուներ",native:"Մայրենի",
-proj_title:"Նախագծեր",proj_sub:"Android հավելվածներ, տեսախաղեր և ԱԲ նախագծեր։ Տեսանյութերը՝ շուտով։",soon:"Տեսանյութը՝ շուտով",p1:"Android հավելված",p2:"Տեսախաղ",p3:"ԱԲ նախագիծ",p4:"Laravel վեբ հավելված",
+proj_title:"Նախագծեր",proj_sub:"Android հավելվածներ, տեսախաղեր և ԱԲ նախագծեր։ Տեսանյութերը՝ շուտով։",soon:"Տեսանյութը՝ շուտով",p1:"SismoCat · Երկրաշարժերի որոնիչ",p2:"Տեսախաղ",p3:"ԱԲ նախագիծ",p4:"Laravel վեբ հավելված",
 contact_title:"Եկեք խոսենք",contact_sub:"Փնտրում եմ նոր մարտահրավերներ ծրագրավորման, ԱԲ-ի և տվյալների ոլորտում։",foot:"Նախագծել և մշակել է Տարոնը",c_btn:"Հարցրու իմ ԱԲ-ին",c_title:"Տարոնի օգնականը",c_sub:"Պատասխաններ նրա պրոֆիլի մասին",c_send:"Ուղարկել",c_ph:"Գրիր քո հարցը…"}
 };
 const CERTS=[
@@ -571,7 +573,7 @@ inp.addEventListener("keydown",e=>{if(e.key!=="Enter")return;const c=inp.value.t
 
 /* ===== CHATBOT (respuestas preconfiguradas) ===== */
 const BOT={
-es:{chips:["¿Quién es Taron?","¿Qué experiencia tiene?","¿Sabe Python?","¿Por qué contratarle?","¿Cómo le contacto?"],
+es:{how:"¡Todo bien, gracias! Aquí sigo, listo para hablarte de Taron.",bot:"Soy un asistente con respuestas preparadas por Taron, no una persona. Para hablar con él directamente: taronarakelyan05@gmail.com.",money:"Las condiciones y el salario prefiere hablarlos directamente en una entrevista. Escríbele a taronarakelyan05@gmail.com.",personal:"Eso mejor pregúntaselo a él en persona 😉. Yo solo sé de su perfil profesional.",joke:"¿Por qué los programadores confunden Halloween con Navidad? Porque OCT 31 = DEC 25.",rude:"Entiendo. Si quieres, puedo contarte algo útil sobre Taron: su experiencia, sus estudios o cómo contactarle.",offt:"Eso se sale de lo que sé. Solo respondo sobre Taron: experiencia, estudios, habilidades, proyectos o contacto.",gib:"Mmm, eso no lo he entendido. ¿Probamos con «¿Qué experiencia tiene?» o «¿Sabe Python?»?",fb2:"No estoy seguro de qué me preguntas. Prueba con alguna de las preguntas de abajo.",fb3:"Esa no me la sé. Pero puedo hablarte de su experiencia, sus certificados o sus idiomas.",chips:["¿Quién es Taron?","¿Qué experiencia tiene?","¿Sabe Python?","¿Por qué contratarle?","¿Cómo le contacto?"],
 greet:"¡Hola! Soy el asistente de Taron. Pregúntame por su experiencia, estudios, habilidades o cómo contactarle.",
 about:"Taron Arakelyan es desarrollador backend y estudiante del Máster FP en Inteligencia Artificial y Big Data en Monlau. Viene del mundo de los sistemas (SMR) y del desarrollo (DAM), y ahora se centra en IA y datos.",
 studies:"Ha estudiado el CFGM de Sistemas Microinformáticos y Redes (2022–2024) y el CFGS de Desarrollo de Aplicaciones Multiplataforma (2024–2026), los dos en Escola Pia Mataró. Desde septiembre de 2026 cursa el Máster FP en IA y Big Data en Monlau.",
@@ -591,7 +593,7 @@ bye:"¡Hasta luego! Gracias por visitar el portafolio.",
 fallback:"No tengo una respuesta exacta para eso. Prueba a preguntarme por su experiencia, estudios, habilidades, idiomas o contacto.",
 no:"{t} no aparece todavía en su perfil. Aun así, está formándose en IA y aprende rápido herramientas nuevas.",
 tech:{python:"Python: lo usa en el Máster de IA para análisis de datos y desarrollo de modelos.",java:"Java: lo aprendió en el grado de DAM, donde también hizo apps con Android Studio.",php:"PHP: lo usó a diario en ITEMVIRTUAL para el desarrollo backend.",laravel:"Laravel: su framework principal en ITEMVIRTUAL, donde creó aplicaciones web, esquemas de base de datos y modelos con sus relaciones.",sql:"Bases de datos: diseñó y gestionó bases de datos MySQL, y consultaba los registros con DBeaver y HeidiSQL.",html:"HTML y CSS: los usa para la parte web, como este portafolio.",git:"Git y GitHub: los usó en ITEMVIRTUAL para el control de versiones y el trabajo en equipo.",android:"Android: ha desarrollado apps con Android Studio; los vídeos estarán pronto en Proyectos.",ml:"Machine Learning: lo está estudiando en el Máster de IA y Big Data de Monlau.",dl:"Deep Learning: forma parte de su formación actual en el Máster de IA y Big Data.",llm:"LLMs y Prompt Engineering: los trabaja en el Máster y en sus certificaciones de Anthropic.",claude:"Claude: tiene 3 certificaciones de Anthropic (Claude 101, Claude Code 101 y Building with the Claude API), que cubren prompts, la API y MCP.",tools:"Herramientas: trabaja con VS Code, PhpStorm, DBeaver y HeidiSQL.",support:"Sistemas: tiene base de redes, hardware y soporte técnico por el grado de SMR y sus prácticas en el Institut Alexandre Satorras."}},
-ca:{chips:["Qui és Taron?","Quina experiència té?","Sap Python?","Per què contractar-lo?","Com el contacto?"],
+ca:{how:"Tot bé, gràcies! Aquí segueixo, a punt per parlar-te de Taron.",bot:"Sóc un assistent amb respostes preparades per Taron, no una persona. Per parlar amb ell directament: taronarakelyan05@gmail.com.",money:"Les condicions i el sou prefereix parlar-los directament en una entrevista. Escriu-li a taronarakelyan05@gmail.com.",personal:"Això millor pregunta-li a ell en persona 😉. Jo només sé del seu perfil professional.",joke:"Per què els programadors confonen Halloween amb Nadal? Perquè OCT 31 = DEC 25.",rude:"Entesos. Si vols, et puc explicar alguna cosa útil sobre Taron: la seva experiència, els seus estudis o com contactar-lo.",offt:"Això queda fora del que sé. Només responc sobre Taron: experiència, estudis, habilitats, projectes o contacte.",gib:"Mmm, això no ho he entès. Provem amb «Quina experiència té?» o «Sap Python?»?",fb2:"No estic segur de què em preguntes. Prova amb alguna de les preguntes de sota.",fb3:"Aquesta no me la sé. Però et puc parlar de la seva experiència, els certificats o els idiomes.",chips:["Qui és Taron?","Quina experiència té?","Sap Python?","Per què contractar-lo?","Com el contacto?"],
 greet:"Hola! Sóc l'assistent de Taron. Pregunta'm per la seva experiència, estudis, habilitats o com contactar-lo.",
 about:"Taron Arakelyan és desenvolupador backend i estudiant del Màster FP en Intel·ligència Artificial i Big Data a Monlau. Ve del món dels sistemes (SMR) i del desenvolupament (DAM), i ara se centra en IA i dades.",
 studies:"Ha estudiat el CFGM de Sistemes Microinformàtics i Xarxes (2022–2024) i el CFGS de Desenvolupament d'Aplicacions Multiplataforma (2024–2026), tots dos a l'Escola Pia Mataró. Des de setembre de 2026 cursa el Màster FP en IA i Big Data a Monlau.",
@@ -611,7 +613,7 @@ bye:"Fins aviat! Gràcies per visitar el portafoli.",
 fallback:"No tinc una resposta exacta per a això. Prova de preguntar-me per la seva experiència, estudis, habilitats, idiomes o contacte.",
 no:"{t} encara no apareix al seu perfil. Tot i així, s'està formant en IA i aprèn ràpid eines noves.",
 tech:{python:"Python: el fa servir al Màster d'IA per a l'anàlisi de dades i el desenvolupament de models.",java:"Java: el va aprendre al grau de DAM, on també va fer apps amb Android Studio.",php:"PHP: el feia servir cada dia a ITEMVIRTUAL per al desenvolupament backend.",laravel:"Laravel: el seu framework principal a ITEMVIRTUAL, on va crear aplicacions web, esquemes de base de dades i models amb les seves relacions.",sql:"Bases de dades: va dissenyar i gestionar bases de dades MySQL, i consultava els registres amb DBeaver i HeidiSQL.",html:"HTML i CSS: els fa servir per a la part web, com aquest portafoli.",git:"Git i GitHub: els va fer servir a ITEMVIRTUAL per al control de versions i el treball en equip.",android:"Android: ha desenvolupat apps amb Android Studio; els vídeos aviat seran a Projectes.",ml:"Machine Learning: l'està estudiant al Màster d'IA i Big Data de Monlau.",dl:"Deep Learning: forma part de la seva formació actual al Màster d'IA i Big Data.",llm:"LLMs i Prompt Engineering: els treballa al Màster i a les seves certificacions d'Anthropic.",claude:"Claude: té 3 certificacions d'Anthropic (Claude 101, Claude Code 101 i Building with the Claude API), que cobreixen prompts, l'API i MCP.",tools:"Eines: treballa amb VS Code, PhpStorm, DBeaver i HeidiSQL.",support:"Sistemes: té base de xarxes, maquinari i suport tècnic pel grau d'SMR i les pràctiques a l'Institut Alexandre Satorras."}},
-en:{chips:["Who is Taron?","What experience does he have?","Does he know Python?","Why hire him?","How can I contact him?"],
+en:{how:"All good, thanks! I'm here and ready to tell you about Taron.",bot:"I'm an assistant with answers prepared by Taron, not a person. To talk to him directly: taronarakelyan05@gmail.com.",money:"He prefers to discuss conditions and salary directly in an interview. Email him at taronarakelyan05@gmail.com.",personal:"You'd better ask him that in person 😉. I only know about his professional profile.",joke:"Why do programmers mix up Halloween and Christmas? Because OCT 31 = DEC 25.",rude:"Understood. If you like, I can tell you something useful about Taron: his experience, studies or how to contact him.",offt:"That's outside what I know. I only answer about Taron: experience, studies, skills, projects or contact.",gib:"Hmm, I didn't get that. Shall we try “What experience does he have?” or “Does he know Python?”",fb2:"I'm not sure what you're asking. Try one of the questions below.",fb3:"I don't know that one. But I can tell you about his experience, certificates or languages.",chips:["Who is Taron?","What experience does he have?","Does he know Python?","Why hire him?","How can I contact him?"],
 greet:"Hi! I'm Taron's assistant. Ask me about his experience, studies, skills or how to contact him.",
 about:"Taron Arakelyan is a backend developer and a student of the Vocational Master's in Artificial Intelligence and Big Data at Monlau. He comes from systems (SMR) and software development (DAM), and is now focused on AI and data.",
 studies:"He completed a Vocational Diploma in Computer Systems and Networks (2022–2024) and a Higher Diploma in Multiplatform App Development (2024–2026), both at Escola Pia Mataró. Since September 2026 he has been studying the Vocational Master's in AI and Big Data at Monlau.",
@@ -631,7 +633,7 @@ bye:"Bye! Thanks for visiting the portfolio.",
 fallback:"I don't have an exact answer for that. Try asking about his experience, studies, skills, languages or contact details.",
 no:"{t} isn't on his profile yet. Even so, he is training in AI and picks up new tools quickly.",
 tech:{python:"Python: he uses it in the AI Master's for data analysis and model development.",java:"Java: he learned it in the DAM degree, where he also built apps with Android Studio.",php:"PHP: he used it every day at ITEMVIRTUAL for backend development.",laravel:"Laravel: his main framework at ITEMVIRTUAL, where he built web applications, database schemas and models with their relationships.",sql:"Databases: he designed and managed MySQL databases and checked records with DBeaver and HeidiSQL.",html:"HTML and CSS: he uses them for the web side, like this portfolio.",git:"Git and GitHub: he used them at ITEMVIRTUAL for version control and teamwork.",android:"Android: he has built apps with Android Studio; the videos will be in Projects soon.",ml:"Machine Learning: he is studying it in the AI and Big Data Master's at Monlau.",dl:"Deep Learning: it is part of his current training in the AI and Big Data Master's.",llm:"LLMs and Prompt Engineering: he works with them in the Master's and in his Anthropic certifications.",claude:"Claude: he holds 3 Anthropic certifications (Claude 101, Claude Code 101 and Building with the Claude API), covering prompts, the API and MCP.",tools:"Tools: he works with VS Code, PhpStorm, DBeaver and HeidiSQL.",support:"Systems: he has a background in networks, hardware and tech support from his SMR diploma and his internship at Institut Alexandre Satorras."}},
-hy:{chips:["Ո՞վ է Տարոնը","Ի՞նչ փորձ ունի","Գիտի՞ Python","Ինչո՞ւ ընտրել նրան","Ինչպե՞ս կապվել նրա հետ"],
+hy:{how:"Ամեն ինչ լավ է, շնորհակալություն։ Պատրաստ եմ պատմել Տարոնի մասին։",bot:"Ես օգնական եմ՝ Տարոնի պատրաստած պատասխաններով, ոչ թե մարդ։ Նրա հետ անմիջապես խոսելու համար՝ taronarakelyan05@gmail.com։",money:"Պայմանների և աշխատավարձի մասին նա նախընտրում է խոսել հարցազրույցի ժամանակ։ Գրիր taronarakelyan05@gmail.com հասցեին։",personal:"Դա ավելի լավ է հարցնել հենց իրեն 😉։ Ես գիտեմ միայն նրա մասնագիտական պրոֆիլը։",joke:"Ինչո՞ւ են ծրագրավորողները շփոթում Halloween-ը և Սուրբ Ծնունդը։ Որովհետև OCT 31 = DEC 25։",rude:"Հասկանալի է։ Եթե ուզում ես, կարող եմ պատմել Տարոնի փորձի, ուսման կամ կապի մասին։",offt:"Դա իմ իմացածից դուրս է։ Պատասխանում եմ միայն Տարոնի մասին՝ փորձ, ուսում, հմտություններ, նախագծեր կամ կապ։",gib:"Հմմ, չհասկացա։ Փորձենք «Ի՞նչ փորձ ունի» կամ «Գիտի՞ Python»։",fb2:"Վստահ չեմ, թե ինչ ես հարցնում։ Փորձիր ներքևի հարցերից մեկը։",fb3:"Դա չգիտեմ։ Բայց կարող եմ պատմել նրա փորձի, վկայականների կամ լեզուների մասին։",chips:["Ո՞վ է Տարոնը","Ի՞նչ փորձ ունի","Գիտի՞ Python","Ինչո՞ւ ընտրել նրան","Ինչպե՞ս կապվել նրա հետ"],
 greet:"Բարև։ Ես Տարոնի օգնականն եմ։ Հարցրու նրա փորձի, ուսման, հմտությունների կամ կապի մասին։",
 about:"Տարոն Առաքելյանը backend ծրագրավորող է և Monlau-ում սովորում է Արհեստական բանականության և Big Data-ի մասնագիտական մագիստրատուրայում։ Նա եկել է համակարգերի (SMR) և ծրագրավորման (DAM) ոլորտներից, իսկ հիմա կենտրոնացած է ԱԲ-ի և տվյալների վրա։",
 studies:"Escola Pia Mataró-ում ավարտել է «Համակարգչային համակարգեր և ցանցեր» (2022–2024) և «Բազմահարթակ հավելվածների մշակում» (2024–2026) ծրագրերը։ 2026 թ. սեպտեմբերից սովորում է ԱԲ և Big Data մագիստրատուրայում Monlau-ում։",
@@ -669,6 +671,13 @@ const INTENTS={
  hire:["contratar","contratarle","fichar","por que","porque elegir","ventajas","fortalezas","punto fuerte","contractar","per que","hire","why","strengths","strength","best","aporta","aportar","valor","value","ինչու","ընտրել"],
  soft:["equipo","liderazgo","personalidad","actitud","equip","lideratge","team","teamwork","leadership","personality","soft","adaptabilidad","adaptability","resolver problemas","problem solving","թիմ","թիմում"],
  thanks:["gracias","gracies","thanks","thank","thx","merci","grax","շնորհակալ","մերսի"],
+ how:["que tal","como estas","como va","com estas","com va","how are you","whats up","sup","ինչպես ես","ոնց ես"],
+ bot:["eres una ia","eres un bot","eres humano","eres real","ets un bot","ets humà","are you a bot","are you human","are you real","are you ai","chatgpt","robot","bot","ռոբոտ","մարդ ես"],
+ money:["salario","sueldo","cobrar","cobra","pagar","dinero","sou","diners","salary","pay","money","wage","price","աշխատավարձ","փող"],
+ personal:["edad","anos tiene","novia","pareja","hobbies","hobby","aficiones","gustos","comida","futbol","religion","politica","musica","age","old is","girlfriend","boyfriend","married","favorite","favourite","aficions","parella","տարեկան","հոբբի","ընկերուհի"],
+ joke:["chiste","broma","acudit","joke","funny","gracioso","divertido","կատակ","անեկդոտ"],
+ rude:["tonto","idiota","inutil","mierda","basura","feo","estupido","stupid","idiot","useless","shit","trash","dumb","merda","inutil","հիմար"],
+ offt:["tiempo hace","clima","noticias","receta","pelicula","series","weather","news","recipe","movie","temps fa","bitcoin","crypto","capital de","presidente","եղանակ"],
  bye:["adios","adeu","bye","chao","ciao","hasta luego","fins aviat","see you","goodbye","ցտեսություն"]
 };
 const TECH={
@@ -682,7 +691,7 @@ const TECH={
  support:["hardware","redes","xarxes","network","networks","soporte","suport","support","sistemas","sistemes","systems","mantenimiento","manteniment","maintenance"]
 };
 const UNKNOWN=["react","angular","vue","node","nodejs","typescript","javascript","docker","kubernetes","aws","azure","gcp","c#","csharp","c++","cpp","golang","rust","kotlin","swift","flutter","django","flask","spring","mongodb","postgres","postgresql","tensorflow","pytorch","pandas","numpy","scikit","sklearn","spark","hadoop","power bi","tableau","excel","unity","unreal","figma","linux","bash","jenkins","terraform","firebase","next","nextjs","ruby","rails","scala","r"];
-const norm=t=>t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[՞՛՜։«»¿?¡!.,;:()"'’·]/g," ").replace(/\s+/g," ").trim();
+const norm=t=>t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[՞՛՜]/g,"").replace(/[։«»¿?¡!.,;:()"'’·]/g," ").replace(/\s+/g," ").trim();
 function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;
  for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]}
 function hit(text,toks,k){
@@ -697,6 +706,7 @@ const MARK={es:["gracias","hola","contratar","que","quien","sabe","tiene","donde
  en:["thanks","hello","hire","who","what","does","he","is","the","and","where","how","why","know","have","has","his","can","him","do","experience","languages","speak","about"]};
 function detect(q){if(/[\u0531-\u058F]/.test(q))return "hy";const tk=norm(q).split(" ");let best=L,bs=0;
  for(const l of ["es","ca","en"]){const n=tk.filter(w=>MARK[l].includes(w)).length;if(n>bs||(n===bs&&n>0&&l===L)){bs=n;best=l}}return bs?best:L}
+let fbn=0;
 function answer(q){
   const lang=detect(q); const B=BOT[lang];
   const text=norm(q),toks=text.split(" ");
@@ -705,6 +715,9 @@ function answer(q){
   const tk2=toks.filter(w=>!UNKNOWN.includes(w)),tx2=tk2.join(" ");const sc={};for(const [i,ks] of Object.entries(INTENTS)){const n=ks.filter(k=>k.length<=3?tk2.includes(k):hit(tx2,tk2,k)).length;if(n)sc[i]=n}
   if(techs.length||unk.length){delete sc.skills;if(techs.includes("ml")||techs.includes("dl")||techs.includes("llm"))delete sc.ai;if(techs.includes("support"))delete sc.exp}
   if(sc.cv)delete sc.contact;
+  const SPECIAL=["rude","joke","offt","money","bot","personal","how"];const sp=SPECIAL.find(k=>sc[k]);
+  if(sp&&!techs.length)return B[sp];
+  if(/^(ja|je|ji|ha|he|lo|xd)+$/.test(text.replace(/ /g,"")))return B.joke;
   const order=Object.keys(INTENTS);
   let ints=Object.keys(sc).sort((a,b)=>sc[b]-sc[a]||order.indexOf(a)-order.indexOf(b));
   if(ints.length>1)ints=ints.filter(i=>i!=="greet"&&i!=="thanks");
@@ -714,7 +727,10 @@ function answer(q){
   ints.forEach(i=>out.push(B[i]));
   techs.forEach(t=>out.push(B.tech[t]));
   unk.forEach(u=>out.push(B.no.replace("{t}",u.charAt(0).toUpperCase()+u.slice(1))));
-  return out.length?out.join("\n\n"):B.fallback;
+  if(out.length)return out.join("\n\n");
+  const letters=text.replace(/[^a-z\u0531-\u058F]/g,"");
+  if(letters.length<2||(/^[a-z]+$/.test(letters)&&!/[aeiou]/.test(letters))||/(.)\1{3,}/.test(letters)||/[^aeiou]{5,}/.test(letters)||(toks.length===1&&letters.length>9))return B.gib;
+  const fb=[B.fallback,B.fb2,B.fb3];return fb[(fbn++)%3];
 }
 const chat=document.getElementById("chat"),cm=document.getElementById("cm"),ci=document.getElementById("ci"),cq=document.getElementById("cq");
 function bubble(t,who){const d=document.createElement("div");d.className="msg "+who;d.textContent=t;cm.appendChild(d);cm.scrollTop=cm.scrollHeight;return d}
@@ -738,6 +754,8 @@ setInterval(()=>{if(tipUsed||document.getElementById("term").classList.contains(
  setTimeout(()=>tip.classList.remove("on"),3200)},9000);
 tb.addEventListener("click",()=>{tipUsed=true;tip.classList.remove("on")});
 
+document.querySelectorAll(".snd").forEach(b=>b.onclick=()=>{const v=b.parentElement.querySelector("video");v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}
+ b.querySelector(".w").style.display=v.muted?"none":"";b.querySelector(".m").style.display=v.muted?"":"none"});
 const _sl=setLang;setLang=function(l){_sl(l);chatLang()};
 setLang(L);
 </script>
